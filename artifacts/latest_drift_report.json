@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T18:54:29.313135",
+  "checked_at": "2026-12-08T17:57:40.259653",
   "total_features": 18,
   "features_with_drift": 16,
   "drift_detected": true,
@@ -10,7 +10,7 @@
       "drift_detected": false
     },
     "day_of_week": {
-      "ks_statistic": 0.8,
+      "ks_statistic": 0.8083,
       "p_value": 0.0,
       "drift_detected": true
     },
@@ -20,77 +20,77 @@
       "drift_detected": false
     },
     "is_weekend": {
-      "ks_statistic": 0.1917,
-      "p_value": 0.0016,
+      "ks_statistic": 0.4,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_1h": {
-      "ks_statistic": 0.1562,
-      "p_value": 0.0171,
+      "ks_statistic": 0.425,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_2h": {
-      "ks_statistic": 0.1562,
-      "p_value": 0.0171,
+      "ks_statistic": 0.4167,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_24h": {
-      "ks_statistic": 0.3312,
+      "ks_statistic": 0.3583,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_48h": {
-      "ks_statistic": 0.2729,
+      "ks_statistic": 0.3438,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_168h": {
-      "ks_statistic": 0.3542,
+      "ks_statistic": 0.275,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_6h_mean": {
-      "ks_statistic": 0.1625,
-      "p_value": 0.0116,
+      "ks_statistic": 0.4104,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_12h_mean": {
-      "ks_statistic": 0.1958,
-      "p_value": 0.0011,
+      "ks_statistic": 0.3729,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_24h_mean": {
-      "ks_statistic": 0.2604,
+      "ks_statistic": 0.3708,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_6h_std": {
-      "ks_statistic": 0.1688,
-      "p_value": 0.0078,
+      "ks_statistic": 0.2542,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_24h_std": {
-      "ks_statistic": 0.2458,
+      "ks_statistic": 0.3417,
       "p_value": 0.0,
       "drift_detected": true
     },
     "temperature_c": {
-      "ks_statistic": 0.25,
+      "ks_statistic": 0.3167,
       "p_value": 0.0,
       "drift_detected": true
     },
     "wind_speed_ms": {
-      "ks_statistic": 0.2,
-      "p_value": 0.0008,
+      "ks_statistic": 0.3667,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "cloud_cover_pct": {
-      "ks_statistic": 0.2917,
+      "ks_statistic": 0.4083,
       "p_value": 0.0,
       "drift_detected": true
     },
     "humidity_pct": {
-      "ks_statistic": 0.3917,
+      "ks_statistic": 0.725,
       "p_value": 0.0,
       "drift_detected": true
     }
