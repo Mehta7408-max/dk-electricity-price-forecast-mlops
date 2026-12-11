@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T22:15:10.156548",
+  "checked_at": "2026-12-11T23:07:07.416426",
   "total_features": 18,
   "features_with_drift": 16,
   "drift_detected": true,
@@ -10,7 +10,7 @@
       "drift_detected": false
     },
     "day_of_week": {
-      "ks_statistic": 0.4083,
+      "ks_statistic": 0.6,
       "p_value": 0.0,
       "drift_detected": true
     },
@@ -20,62 +20,62 @@
       "drift_detected": false
     },
     "is_weekend": {
-      "ks_statistic": 0.4,
-      "p_value": 0.0,
+      "ks_statistic": 0.2083,
+      "p_value": 0.0004,
       "drift_detected": true
     },
     "price_lag_1h": {
-      "ks_statistic": 0.6979,
+      "ks_statistic": 0.5708,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_2h": {
-      "ks_statistic": 0.6896,
+      "ks_statistic": 0.5729,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_24h": {
-      "ks_statistic": 0.7062,
+      "ks_statistic": 0.6271,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_48h": {
-      "ks_statistic": 0.7562,
+      "ks_statistic": 0.6,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_168h": {
-      "ks_statistic": 0.4562,
+      "ks_statistic": 0.8333,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_6h_mean": {
-      "ks_statistic": 0.7,
+      "ks_statistic": 0.5958,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_12h_mean": {
-      "ks_statistic": 0.7125,
+      "ks_statistic": 0.6021,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_24h_mean": {
-      "ks_statistic": 0.7854,
+      "ks_statistic": 0.5917,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_6h_std": {
-      "ks_statistic": 0.3438,
+      "ks_statistic": 0.2479,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_24h_std": {
-      "ks_statistic": 0.4729,
+      "ks_statistic": 0.3875,
       "p_value": 0.0,
       "drift_detected": true
     },
     "temperature_c": {
-      "ks_statistic": 0.275,
+      "ks_statistic": 0.675,
       "p_value": 0.0,
       "drift_detected": true
     },
@@ -85,12 +85,12 @@
       "drift_detected": true
     },
     "cloud_cover_pct": {
-      "ks_statistic": 0.1417,
-      "p_value": 0.0399,
+      "ks_statistic": 0.5333,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "humidity_pct": {
-      "ks_statistic": 0.4833,
+      "ks_statistic": 0.4917,
       "p_value": 0.0,
       "drift_detected": true
     }
