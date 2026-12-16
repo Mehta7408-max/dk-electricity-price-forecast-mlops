@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15T01:08:37.569388",
+  "checked_at": "2026-12-16T02:06:34.384241",
   "total_features": 18,
-  "features_with_drift": 15,
+  "features_with_drift": 16,
   "drift_detected": true,
   "details": {
     "hour": {
@@ -10,7 +10,7 @@
       "drift_detected": true
     },
     "day_of_week": {
-      "ks_statistic": 0.8487,
+      "ks_statistic": 0.6471,
       "p_value": 0.0,
       "drift_detected": true
     },
@@ -25,72 +25,72 @@
       "drift_detected": true
     },
     "price_lag_1h": {
-      "ks_statistic": 0.2786,
+      "ks_statistic": 0.4584,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_2h": {
-      "ks_statistic": 0.2702,
+      "ks_statistic": 0.4501,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_24h": {
-      "ks_statistic": 0.1536,
-      "p_value": 0.019,
+      "ks_statistic": 0.3731,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_48h": {
-      "ks_statistic": 0.2933,
+      "ks_statistic": 0.3431,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_lag_168h": {
-      "ks_statistic": 0.3248,
+      "ks_statistic": 0.2933,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_6h_mean": {
-      "ks_statistic": 0.2786,
+      "ks_statistic": 0.4606,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_12h_mean": {
-      "ks_statistic": 0.2908,
+      "ks_statistic": 0.4461,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_24h_mean": {
-      "ks_statistic": 0.3334,
+      "ks_statistic": 0.5265,
       "p_value": 0.0,
       "drift_detected": true
     },
     "price_rolling_6h_std": {
-      "ks_statistic": 0.0727,
-      "p_value": 0.6593,
+      "ks_statistic": 0.1175,
+      "p_value": 0.1291,
       "drift_detected": false
     },
     "price_rolling_24h_std": {
-      "ks_statistic": 0.109,
-      "p_value": 0.1885,
-      "drift_detected": false
+      "ks_statistic": 0.2334,
+      "p_value": 0.0,
+      "drift_detected": true
     },
     "temperature_c": {
-      "ks_statistic": 0.7731,
+      "ks_statistic": 0.9412,
       "p_value": 0.0,
       "drift_detected": true
     },
     "wind_speed_ms": {
-      "ks_statistic": 0.2277,
-      "p_value": 0.0001,
+      "ks_statistic": 0.6249,
+      "p_value": 0.0,
       "drift_detected": true
     },
     "cloud_cover_pct": {
-      "ks_statistic": 0.605,
+      "ks_statistic": 0.5462,
       "p_value": 0.0,
       "drift_detected": true
     },
     "humidity_pct": {
-      "ks_statistic": 0.891,
+      "ks_statistic": 0.5888,
       "p_value": 0.0,
       "drift_detected": true
     }
